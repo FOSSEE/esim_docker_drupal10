@@ -6,3 +6,4 @@ dependencies:
 type: module
 configure: entity.flexslider.collection
 core_version_requirement: ^9 || ^10 || ^11
+version: 3.0.0

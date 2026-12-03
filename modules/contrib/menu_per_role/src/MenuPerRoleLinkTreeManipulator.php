@@ -68,8 +68,7 @@ class MenuPerRoleLinkTreeManipulator extends DefaultMenuLinkTreeManipulators {
     ];
 
     if ($this->bypassAccessCheck()) {
-      $result->andIf(AccessResult::neutral()->addCacheContexts($cache_contexts));
-      return $result;
+      return $result->andIf(AccessResult::allowed()->addCacheContexts($cache_contexts));
     }
 
     if ($instance instanceof MenuLinkContent) {
