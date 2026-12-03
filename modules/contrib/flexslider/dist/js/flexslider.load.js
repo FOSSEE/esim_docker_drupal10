@@ -2,20 +2,14 @@
   'use strict';
 
   (function ($) {
-    var flexsliderInstances = [];
     function flexsliderInit(sliderId, optionset, context) {
       var $slider = $("#".concat(sliderId), context);
-      var breakpoint = getBreakpoint();
       if ($slider.hasClass("flexslider-processed")) {
         return;
       }
       $slider.addClass("flexslider-processed");
       $slider.find("ul.slides > li > *").removeAttr("width").removeAttr("height");
       if (optionset) {
-        if (breakpoint) {
-          optionset.minItems = breakpoint.minItems;
-          optionset.maxItems = breakpoint.maxItems;
-        }
         $slider.flexslider($.extend({}, optionset, {
           start: function start(slider) {
             slider.trigger("start", [slider]);
@@ -36,7 +30,6 @@
             slider.trigger("removed", [slider]);
           },
           init: function init(slider) {
-            flexsliderInstances.push(slider);
             slider.trigger("init", [slider]);
           }
         }));
@@ -66,37 +59,6 @@
         });
       }
     };
-    function getBreakpoint() {
-      var breakpoint = null;
-      var _drupalSettings$flexs = drupalSettings.flexslider,
-        instances = _drupalSettings$flexs.instances,
-        optionSets = _drupalSettings$flexs.optionsets;
-      Object.keys(instances).forEach(function (flexsliderId) {
-        var optionSet = optionSets[instances[flexsliderId]];
-        if (!optionSet.responsive) {
-          return;
-        }
-        Object.values(optionSet.responsive).forEach(function (candidate) {
-          if (window.matchMedia(candidate.mediaQuery).matches) {
-            breakpoint = candidate;
-          }
-        });
-      });
-      return breakpoint;
-    }
-    function handleBreakPoints() {
-      if (flexsliderInstances.length < 1) {
-        return;
-      }
-      var breakpoint = getBreakpoint();
-      if (breakpoint) {
-        flexsliderInstances.forEach(function (flexslider) {
-          flexslider.vars.minItems = breakpoint.minItems;
-          flexslider.vars.maxItems = breakpoint.maxItems;
-        });
-      }
-    }
-    $(window).resize(handleBreakPoints);
   })(jQuery);
 
 })();

@@ -3,12 +3,6 @@
  * Loads the FlexSlider library.
  */
 (function ($) {
-
-  /**
-   * Keeps track of initialized flexslider instances.
-   */
-  const flexsliderInstances = [];
-
   /**
    * Initialize the flexslider instance.
    *
@@ -22,7 +16,6 @@
    */
   function flexsliderInit(sliderId, optionset, context) {
     const $slider = $(`#${sliderId}`, context);
-    const breakpoint = getBreakpoint();
 
     // Avoid initializing more than once.
     if ($slider.hasClass("flexslider-processed")) {
@@ -35,12 +28,6 @@
 
     // Initialize the slider.
     if (optionset) {
-      // If a breakpoint is set and matches, apply it on initialization.
-      if (breakpoint) {
-        optionset.minItems = breakpoint.minItems;
-        optionset.maxItems = breakpoint.maxItems;
-      }
-
       $slider.flexslider(
         $.extend({}, optionset, {
           start(slider) {
@@ -62,7 +49,6 @@
             slider.trigger("removed", [slider]);
           },
           init(slider) {
-            flexsliderInstances.push(slider);
             slider.trigger("init", [slider]);
           },
         })
@@ -118,52 +104,4 @@
       });
     },
   };
-
-  /**
-   * Determines which breakpoint matches the current screen size.
-   */
-  function getBreakpoint() {
-    let breakpoint = null;
-    const {
-      instances: instances,
-      optionsets: optionSets
-    } = drupalSettings.flexslider;
-
-    Object.keys(instances).forEach((flexsliderId) => {
-      const optionSet = optionSets[instances[flexsliderId]];
-      if (!optionSet.responsive) {
-        return;
-      }
-
-      Object
-        .values(optionSet.responsive)
-        .forEach(candidate => {
-          if (window.matchMedia(candidate.mediaQuery).matches) {
-            breakpoint = candidate;
-          }
-        });
-    });
-
-    return breakpoint;
-  }
-
-  /**
-   * Handle amount of items to show based on configured breakpoints.
-   */
-  function handleBreakPoints() {
-    if (flexsliderInstances.length < 1) {
-      return;
-    }
-
-    const breakpoint = getBreakpoint();
-    if (breakpoint) {
-      flexsliderInstances.forEach(flexslider => {
-        flexslider.vars.minItems = breakpoint.minItems;
-        flexslider.vars.maxItems = breakpoint.maxItems;
-      });
-    }
-  }
-
-  // Apply breakpoints when resizing.
-  $(window).resize(handleBreakPoints);
 })(jQuery);

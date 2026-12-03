@@ -1,7 +1,7 @@
 {
   "name": "@flexslider/flexslider",
   "description": "Build and test tools for Flexslider. Provided by Dropfort Module Build.",
-  "version": "3.0.0-alpha1",
+  "version": "3.0.0",
   "private": true,
   "scripts": {
     "init": "composer install && npm install",
