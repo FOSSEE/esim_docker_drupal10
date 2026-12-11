@@ -34,7 +34,7 @@
 'Research Migration download code':
   title: 'Research Migration download code'
   'restrict access': true
-'administer  Research Migration':
+'administer Research Migration':
   title: 'administer Research Migration'
   'restrict access': true
 'Research Migration generate abstract':

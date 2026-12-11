@@ -165,7 +165,7 @@ esim_research_migration.settings_form:
     _title: 'Research Migration Settings'
     _form: \Drupal\esim_research_migration\Form\EsimResearchMigrationSettingsForm
   requirements:
-    _permission: 'administer  Research Migration'
+    _permission: 'administer Research Migration'
 esim_research_migration._list_research_migration_certificates:
   path: /research-migration-project/certificates
   defaults:
