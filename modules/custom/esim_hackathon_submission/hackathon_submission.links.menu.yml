@@ -22,6 +22,9 @@ hackathon_submission.settings_form:
   route_name: hackathon_submission.settings_form
   title: 'Hackathon submission Settings'
   description: 'Hackathon submission Settings'
+  parent: system.admin
+  weight: 100
+
 hackathon_submission.add_mscd_literature_report_submission:
   route_name: hackathon_submission.add_mscd_literature_report_submission
   title: 'Mixed Signal Circuit Design and Simulation Marathon Submission'

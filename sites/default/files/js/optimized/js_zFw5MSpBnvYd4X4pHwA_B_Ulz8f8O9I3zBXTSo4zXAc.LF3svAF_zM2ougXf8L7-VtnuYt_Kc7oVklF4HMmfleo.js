@@ -1,0 +1,1 @@
+!function(n,o){"use strict";dSplide.extend({Blazy:function(o,t){var e=o.root,d=!0;return{mount:function(){var n=this;o.on("mounted.spb",(function(o){n.preload(!1)})),o.on("move.spb",(function(o){n.preload(!0)})),o.on("moved.spb",(function(n){d=!1}))},preload:function(o){d||setTimeout((function(){var o=n.find(e,".b-loaded ~ .b-loader");n.remove(o)}),100)}}}})}(dBlazy);

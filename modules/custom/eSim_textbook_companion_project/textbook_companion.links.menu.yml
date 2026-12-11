@@ -85,6 +85,9 @@ textbook_companion.settings_form:
   route_name: textbook_companion.settings_form
   title: 'Book Companion Settings'
   description: 'Book Companion Settings'
+  parent: system.admin
+  weight: 100
+
 textbook_companion._data_entry_proposal_all:
   route_name: textbook_companion._data_entry_proposal_all
   title: 'Approved books list'

@@ -16,6 +16,9 @@ lab_migration.settings_form:
   route_name: lab_migration.settings_form
   title: 'Lab Migration Settings'
   description: 'Lab Migration Settings'
+  parent: system.admin
+  weight: 100
+
 lab_migration._list_all_lm_certificates:
   route_name: lab_migration._list_all_lm_certificates
   title: 'List Of All Certificates LM'

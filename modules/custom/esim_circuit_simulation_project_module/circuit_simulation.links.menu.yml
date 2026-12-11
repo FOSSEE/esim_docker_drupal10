@@ -49,6 +49,8 @@ circuit_simulation.settings_form:
   route_name: circuit_simulation.settings_form
   title: 'esim circuit simulation Settings'
   description: 'esim circuit simulation Settings'
+  parent: system.admin
+  weight: 100
 circuit_simulation._list_circuit_simulation_certificates:
   route_name: circuit_simulation._list_circuit_simulation_certificates
   title: 'List of Circuit Simulation Certificates'

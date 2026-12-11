@@ -24,7 +24,13 @@ bootstrap-icons:
   css:
     component:
       css/bootstrap-icons.css: {}
-
+bootstrap:
+  version: 5.3.9
+  css:
+    theme:
+      https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css: { type: external, minified: true }
+  js:
+    https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/js/bootstrap.bundle.min.js: { type: external, minified: true }
 # Theme settings
 theme-settings:
   version: 1.0.3

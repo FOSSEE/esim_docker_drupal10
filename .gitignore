@@ -1,0 +1,32 @@
+ #Ignore everything
+*
+!/.gitignore
+
+
+# Allow directories so Git can access the required paths
+!*/
+
+
+# Keep Composer files
+!/composer.json
+!/composer.lock
+
+
+# Keep libraries
+!/libraries/
+!/libraries/**
+
+
+# Keep custom modules
+!/modules/
+!/modules/custom/
+!/modules/custom/**
+
+
+# Keep uploaded files
+!/sites/
+!/sites/default/
+!/sites/default/files/
+!/sites/default/files/**
+
+

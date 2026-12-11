@@ -62,7 +62,10 @@ class LabMigrationRunForm extends FormBase {
         '#ajax' => [
             'callback' => '::ajax_experiment_list_callback',
             'wrapper' => 'ajax_selected_lab'
-        ]
+        ],
+         '#attributes' => [
+    'class' => ['project-select'],
+  ],
     );
     // var_dump($url_lab_id);die;
     $form['download_lab_wrapper'] = [
