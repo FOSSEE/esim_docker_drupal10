@@ -51,6 +51,9 @@ class TextbookCompanionRunForm extends FormBase {
         'wrapper' => 'textbook-book-wrapper',
         'event' => 'change',
       ],
+       '#attributes' => [
+    'class' => ['project-select'],
+  ],
     ];
 
     // BOOK WRAPPER (contains book info, chapter select & chapter download)

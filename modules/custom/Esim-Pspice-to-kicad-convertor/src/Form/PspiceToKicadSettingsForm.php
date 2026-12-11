@@ -109,13 +109,13 @@ class PspiceToKicadSettingsForm extends FormBase {
    */
   public function submitForm(array &$form, FormStateInterface $form_state) {
 
-    $this->configFactory()->getEditable('pspicefile.settings')
+    $this->configFactory()->getEditable('pspice_to_kicad.settings')
       ->set('kicad_emails', $form_state->getValue('emails'))
       ->set('kicad_cc_emails', $form_state->getValue('cc_emails'))
       ->set('kicad_from_email', $form_state->getValue('from_email'))
-      ->set('pspice_files_extensions', $form_state->getValue(['extensions', 'pspicefile']))
-      ->set('pdfpspicefile_files_extensions', $form_state->getValue(['extensions', 'pdfpspicefile']))
-      ->set('kicad_corrected_files_extensions', $form_state->getValue(['extensions', 'kicadcorrectedfile']))
+      ->set('pspice_files_extensions', $form_state->getValue('pspicefile'))
+      ->set('pdfpspicefile_files_extensions', $form_state->getValue('pdfpspicefile'))
+      ->set('kicad_corrected_files_extensions', $form_state->getValue('kicadcorrectedfile'))
       ->save();
 
     $this->messenger()->addStatus($this->t('Settings updated.'));

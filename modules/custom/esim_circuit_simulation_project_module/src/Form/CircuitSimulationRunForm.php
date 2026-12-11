@@ -63,6 +63,9 @@ class CircuitSimulationRunForm extends FormBase {
         'callback' => '::ajaxProjectDetailsCallback',
         'wrapper' => 'ajax_selected_circuit_simulation'
         ],
+        '#attributes' => [
+    'class' => ['project-select'],
+  ],
     ];
     $form['update_circuit_simulation'] = [
       '#type' => 'container',

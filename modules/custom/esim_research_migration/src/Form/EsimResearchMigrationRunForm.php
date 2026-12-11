@@ -54,6 +54,9 @@ public function buildForm(array $form, FormStateInterface $form_state) {
       'callback' => '::researchMigrationProjectDetailsCallback',
       'wrapper' => 'ajax_research_migration_details',
     ],
+     '#attributes' => [
+    'class' => ['project-select'],
+  ],
   ];
 
   if (!$url_research_migration_id) {

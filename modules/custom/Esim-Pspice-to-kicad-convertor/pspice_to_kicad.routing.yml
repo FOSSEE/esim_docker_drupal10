@@ -81,7 +81,7 @@ pspice_to_kicad.settings:
     _form: '\Drupal\pspice_to_kicad\Form\PspiceToKicadSettingsForm'
     _title: 'Pspice File Settings'
   requirements:
-    _permission: 'administer events'
+    _permission: 'administer pspice_to_kicad'
 
 pspice_to_kicad.convert_file:
   path: '/pspice-to-kicad/convert/file/{id}'

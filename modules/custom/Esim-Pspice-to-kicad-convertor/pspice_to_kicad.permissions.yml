@@ -10,5 +10,7 @@
 'delete pspice_to_kicad file':
   title: 'Files to be deleted'
   description: 'Allows admin to delete files from pspice to kicad.'
-
+'administer pspice_to_kicad':
+  title: 'Administer pspice_to_kicad'
+  description: 'Allows admin to manage pspice to kicad convertor module.'
 

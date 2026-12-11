@@ -25,4 +25,6 @@ pspice_to_kicad.convert_list:
 pspice_to_kicad.settings:
   title: 'Pspice to Kicad Settings'
   route_name: pspice_to_kicad.settings
-  parent: system.admin_config
+  parent: system.admin
+  weight: 100
+
