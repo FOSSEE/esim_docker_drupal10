@@ -16,8 +16,8 @@ use Twig\Source;
 use Twig\Template;
 use Twig\TemplateWrapper;
 
-/* core/modules/system/templates/system-config-form.html.twig */
-class __TwigTemplate_c8e37d025f36344b9a4a6805137f93f1 extends Template
+/* @claro/../images/src/hamburger-menu.svg */
+class __TwigTemplate_653eeb2bb9a283edd6494bf5af0f3554 extends Template
 {
     private Source $source;
     /**
@@ -41,12 +41,9 @@ class __TwigTemplate_c8e37d025f36344b9a4a6805137f93f1 extends Template
     protected function doDisplay(array $context, array $blocks = []): iterable
     {
         $macros = $this->macros;
-        // line 17
-        yield (string) $this->extensions['Drupal\Core\Template\TwigExtension']->escapeFilter($this->env, ($context["form"] ?? null), "html", null, true);
-        yield "
-";
-        $this->env->getExtension('\Drupal\Core\Template\TwigExtension')
-            ->checkDeprecations($context, ["form"]);        return; yield;
+        // line 1
+        yield "<svg fill=\"none\" height=\"16\" viewBox=\"0 0 16 16\" width=\"16\" xmlns=\"http://www.w3.org/2000/svg\"><path clip-rule=\"evenodd\" d=\"m15 9h-14c-.56016 0-1-.43984-1-1s.43984-1 1-1h14c.5602 0 1 .43984 1 1s-.4398 1-1 1zm0-5h-14c-.56016 0-1-.43984-1-1s.43984-1 1-1h14c.5602 0 1 .43984 1 1s-.4398 1-1 1zm-14 8h14c.5602 0 1 .4398 1 1s-.4398 1-1 1h-14c-.56016 0-1-.4398-1-1s.43984-1 1-1z\" fill=\"#003ECC\" fill-rule=\"evenodd\"/></svg>";
+        return; yield;
     }
 
     /**
@@ -54,15 +51,7 @@ class __TwigTemplate_c8e37d025f36344b9a4a6805137f93f1 extends Template
      */
     public function getTemplateName(): string
     {
-        return "core/modules/system/templates/system-config-form.html.twig";
-    }
-
-    /**
-     * @codeCoverageIgnore
-     */
-    public function isTraitable(): bool
-    {
-        return false;
+        return "@claro/../images/src/hamburger-menu.svg";
     }
 
     /**
@@ -78,12 +67,12 @@ class __TwigTemplate_c8e37d025f36344b9a4a6805137f93f1 extends Template
      */
     public function getDebugInfo(): array
     {
-        return array (  45 => 17,);
+        return array (  45 => 1,);
     }
 
     public function getSourceContext(): Source
     {
-        return Source::createWithLazyPath("", "core/modules/system/templates/system-config-form.html.twig", $this->getSourcePath(...));
+        return Source::createWithLazyPath("", "@claro/../images/src/hamburger-menu.svg", $this->getSourcePath(...));
     }
     
     public function ensureSecurityChecked(): void
@@ -96,14 +85,14 @@ class __TwigTemplate_c8e37d025f36344b9a4a6805137f93f1 extends Template
     public function checkSecurity()
     {
         static $tags = [];
-        static $filters = ["escape" => 17];
+        static $filters = [];
         static $functions = [];
         static $tests = [];
 
         try {
             $this->sandbox->checkSecurity(
                 [],
-                [0 => "escape"],
+                [],
                 [],
                 [],
                 $this->source
